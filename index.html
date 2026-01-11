@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claude Dance Party! 🕺</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Make Claude Dance! 🎉</h1>
+
+        <div class="claude-container">
+            <div id="claude" class="claude">
+                <div class="head">
+                    <div class="eye left-eye"></div>
+                    <div class="eye right-eye"></div>
+                    <div class="smile"></div>
+                </div>
+                <div class="body">
+                    <div class="logo">C</div>
+                </div>
+                <div class="arms">
+                    <div class="arm left-arm"></div>
+                    <div class="arm right-arm"></div>
+                </div>
+                <div class="legs">
+                    <div class="leg left-leg"></div>
+                    <div class="leg right-leg"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="danceBtn" class="dance-btn">Start Dancing! 💃</button>
+            <button id="stopBtn" class="stop-btn" style="display: none;">Stop Dancing</button>
+            <button id="changeStyleBtn" class="style-btn">Change Dance Style 🎵</button>
+        </div>
+
+        <div class="dance-style">
+            <p>Current Dance: <span id="danceStyle">Classic Groove</span></p>
+        </div>
+
+        <div class="music-note note1">♪</div>
+        <div class="music-note note2">♫</div>
+        <div class="music-note note3">♪</div>
+        <div class="music-note note4">♫</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
