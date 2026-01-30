@@ -3,50 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Claude Dance Party! 🕺</title>
+    <title>Ludo Game</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <h1>Make Claude Dance! 🎉</h1>
-
-        <div class="claude-container">
-            <div id="claude" class="claude">
-                <div class="head">
-                    <div class="eye left-eye"></div>
-                    <div class="eye right-eye"></div>
-                    <div class="smile"></div>
-                </div>
-                <div class="body">
-                    <div class="logo">C</div>
-                </div>
-                <div class="arms">
-                    <div class="arm left-arm"></div>
-                    <div class="arm right-arm"></div>
-                </div>
-                <div class="legs">
-                    <div class="leg left-leg"></div>
-                    <div class="leg right-leg"></div>
-                </div>
+    <div id="game-container">
+        <h1>Ludo</h1>
+        <div id="info-bar">
+            <div id="turn-indicator">
+                <span class="label">Turn:</span>
+                <span id="current-player" class="player-red">Red</span>
             </div>
+            <div id="dice-area">
+                <div id="dice">&#9856;</div>
+                <button id="roll-btn">Roll Dice</button>
+            </div>
+            <div id="message"></div>
         </div>
-
-        <div class="controls">
-            <button id="danceBtn" class="dance-btn">Start Dancing! 💃</button>
-            <button id="stopBtn" class="stop-btn" style="display: none;">Stop Dancing</button>
-            <button id="changeStyleBtn" class="style-btn">Change Dance Style 🎵</button>
+        <div id="board-container">
+            <canvas id="board" width="600" height="600"></canvas>
         </div>
-
-        <div class="dance-style">
-            <p>Current Dance: <span id="danceStyle">Classic Groove</span></p>
+        <div id="scoreboard">
+            <div class="score player-red-bg">Red: <span id="score-red">0</span>/4</div>
+            <div class="score player-green-bg">Green: <span id="score-green">0</span>/4</div>
+            <div class="score player-yellow-bg">Yellow: <span id="score-yellow">0</span>/4</div>
+            <div class="score player-blue-bg">Blue: <span id="score-blue">0</span>/4</div>
         </div>
-
-        <div class="music-note note1">♪</div>
-        <div class="music-note note2">♫</div>
-        <div class="music-note note3">♪</div>
-        <div class="music-note note4">♫</div>
+        <button id="new-game-btn">New Game</button>
     </div>
-
     <script src="script.js"></script>
 </body>
 </html>
